@@ -2,7 +2,7 @@ services:
 
   feedback-bot:
     build: ./
-    image: registry.marx.guide/amb-public/amb-feedback-bot:${TAG}
+    image: cnightowl/amb-feedback-bot:1.1.2
     command: python feedbackbot/main.py
     restart: unless-stopped
     privileged: false
